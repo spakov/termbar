@@ -1,4 +1,7 @@
 # TermBar
+> [!NOTE]
+> **TermBar is no longer maintained.** This repository is archived and kept for reference.
+
 TermBar is a window manager with a terminal, inspired heavily by [catppuccin for rainmeter](https://github.com/modkavartini/catppuccin). It's a bar that goes on the top or bottom of your screen and is meant to replace the taskbar. TermBar is extremely customizable and uses the [Catppuccin palette](https://catppuccin.com/palette/) throughout.
 
 TermBar is a C# WinUI 3 application for .NET 8.0 and is available as pre-built x64 and ARM64 packaged app releases, signed with a self-signed certificate. It runs on Windows 11 and should support Windows 10 as well, though I haven't tested it.
@@ -83,7 +86,7 @@ The Cpu module displays the current CPU load, refreshing at a configurable inter
 ![A screenshot of the TermBar Cpu module.](screenshots/Cpu.png)
 
 ### Gpu Module
-The Cpu module displays the current CPU load, refreshing at a configurable interval. The percentage can be formatted. This value is obtained via [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/). This currently only works for NVIDIA graphics cards, though LibreHardwareMonitorLib supports AMD and Intel graphics cards as well; I simply have neither to test against.
+The Gpu module displays the current GPU load, refreshing at a configurable interval. The percentage can be formatted. This value is obtained via [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/). This currently only works for NVIDIA graphics cards, though LibreHardwareMonitorLib supports AMD and Intel graphics cards as well; I simply have neither to test against.
 
 ![A screenshot of the TermBar Gpu module.](screenshots/Gpu.png)
 
@@ -95,7 +98,7 @@ Launcher entry icons can be defined specifically in the Launcher module configur
 ![A screenshot of the TermBar Launcher module.](screenshots/Launcher.png)
 
 ### Memory Module
-The Cpu module displays the current memory load, refreshing at a configurable interval. The percentage can be formatted. This value is obtained via [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/).
+The Memory module displays the current memory load, refreshing at a configurable interval. The percentage can be formatted. This value is obtained via [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/).
 
 ![A screenshot of the TermBar Memory module.](screenshots/Memory.png)
 
@@ -137,7 +140,7 @@ The WindowDropdown module is far more compact than the WindowBar module, but als
 
 ## Installing
 1. Install the latest code-signing certificate from [certificates](certificates/) into **Local Machine** > **Trusted Root Certification Authorities**.
-2. Grab the latest [release](https://github.com/spakov/furminal/releases) for x64 or ARM64, depending on your platform.
+2. Grab the latest [release](https://github.com/spakov/termbar/releases) for x64 or ARM64, depending on your platform.
 3. Double click the MSIX package and install it.
 
 ## Architecture
